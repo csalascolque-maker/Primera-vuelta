@@ -1,0 +1,37 @@
+export const ALMACEN_CENTRAL = {
+  nombre: 'Almacén BIOGAS - Parque Industrial Río Seco',
+  lat: -16.35,
+  lng: -71.585,
+}
+
+export const DISTRITOS = [
+  { id: 1, nombre: 'Arequipa (Cercado)', lat: -16.3989, lng: -71.535, tipo: 'urbano_central' },
+  { id: 2, nombre: 'Alto Selva Alegre', lat: -16.378, lng: -71.523, tipo: 'urbano_central' },
+  { id: 3, nombre: 'Cayma', lat: -16.37, lng: -71.545, tipo: 'urbano_central' },
+  { id: 4, nombre: 'Cerro Colorado', lat: -16.365, lng: -71.565, tipo: 'urbano_periferico' },
+  { id: 5, nombre: 'Characato', lat: -16.445, lng: -71.47, tipo: 'rural_cercano' },
+  { id: 6, nombre: 'Chiguata', lat: -16.405, lng: -71.395, tipo: 'rural_cercano' },
+  { id: 7, nombre: 'Jacobo Hunter', lat: -16.435, lng: -71.55, tipo: 'urbano_central' },
+  { id: 8, nombre: 'José Luis Bustamante y Rivero', lat: -16.425, lng: -71.52, tipo: 'urbano_central' },
+  { id: 9, nombre: 'La Joya', lat: -16.595, lng: -71.865, tipo: 'rural_lejano' },
+  { id: 10, nombre: 'Mariano Melgar', lat: -16.395, lng: -71.505, tipo: 'urbano_central' },
+  { id: 11, nombre: 'Miraflores', lat: -16.39, lng: -71.523, tipo: 'urbano_central' },
+  { id: 12, nombre: 'Mollebaya', lat: -16.475, lng: -71.475, tipo: 'rural_cercano' },
+  { id: 13, nombre: 'Paucarpata', lat: -16.42, lng: -71.5, tipo: 'urbano_periferico' },
+  { id: 14, nombre: 'Pocsi', lat: -16.496, lng: -71.334, tipo: 'rural_lejano' },
+  { id: 15, nombre: 'Polobaya', lat: -16.452, lng: -71.355, tipo: 'rural_lejano' },
+  { id: 16, nombre: 'Quequeña', lat: -16.47, lng: -71.455, tipo: 'rural_cercano' },
+  { id: 17, nombre: 'Sabandía', lat: -16.438, lng: -71.475, tipo: 'rural_cercano' },
+  { id: 18, nombre: 'Sachaca', lat: -16.425, lng: -71.565, tipo: 'urbano_periferico' },
+  { id: 19, nombre: 'San Juan de Siguas', lat: -16.22, lng: -72.15, tipo: 'rural_lejano' },
+  { id: 20, nombre: 'San Juan de Tarucani', lat: -16.05, lng: -71.15, tipo: 'rural_lejano' },
+  { id: 21, nombre: 'Santa Isabel de Siguas', lat: -16.235, lng: -72.07, tipo: 'rural_lejano' },
+  { id: 22, nombre: 'Santa Rita de Siguas', lat: -16.3, lng: -72.18, tipo: 'rural_lejano' },
+  { id: 23, nombre: 'Socabaya', lat: -16.44, lng: -71.505, tipo: 'urbano_periferico' },
+  { id: 24, nombre: 'Tiabaya', lat: -16.45, lng: -71.575, tipo: 'urbano_periferico' },
+  { id: 25, nombre: 'Uchumayo', lat: -16.415, lng: -71.63, tipo: 'urbano_periferico' },
+  { id: 26, nombre: 'Vítor', lat: -16.53, lng: -71.78, tipo: 'rural_lejano' },
+  { id: 27, nombre: 'Yanahuara', lat: -16.392, lng: -71.547, tipo: 'urbano_central' },
+  { id: 28, nombre: 'Yarabamba', lat: -16.51, lng: -71.435, tipo: 'rural_lejano' },
+  { id: 29, nombre: 'Yura', lat: -16.23, lng: -71.68, tipo: 'rural_lejano' }
+]

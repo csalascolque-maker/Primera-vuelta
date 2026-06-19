@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-inter { font-family: Inter, ui-sans-serif, system-ui; }
+
+body {
+  background-color: #0F2024;
+  color: #E2E8F0;
+}
+
+button, input, select, textarea { transition: all 200ms ease; }
+
+/* Dark form controls — unlayered CSS wins over Tailwind utility layer */
+input:not([type="color"]):not([type="checkbox"]):not([type="file"]),
+select,
+textarea {
+  background-color: #0D1D20;
+  color: #E2E8F0;
+  border-color: #264245;
+}
+input:not([type="color"]):not([type="checkbox"]):not([type="file"]):focus,
+select:focus,
+textarea:focus {
+  border-color: #028090;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(2,128,144,0.25);
+}
+option { background-color: #0D1D20; color: #E2E8F0; }
+optgroup { background-color: #0D1D20; color: #8FA8AA; }
+
+.animate-modal-open {
+  animation: modalOpen 200ms ease forwards;
+}
+@keyframes modalOpen {
+  from { opacity: 0; transform: translateY(-8px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideOut {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-20px); }
+}
+.animate-slide-in { animation: slideIn 250ms ease forwards; }
+.animate-slide-out { animation: slideOut 250ms ease forwards; }
+
+.table-row-hover:hover { background-color: #1C3237; }
+.table-row-alt:nth-child(even) { background-color: #162B2F; }
+.table-header {
+  background-color: #0D1D20;
+  color: #8FA8AA;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
